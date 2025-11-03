@@ -1,0 +1,36 @@
+<canvas id="myCanvas" width="200px" height="100px" style="border: 1px solid black;">
+</canvas>
+
+<script>
+    const canvas = document.getElementById("myCanvas");
+    const context = canvas.getContext("2d");
+
+    context.strokeStyle = "red";
+    context.lineWidth = 1;
+    context.strokeRect(0,0,200,100);
+
+
+    context.fillStyle = "blue";
+    context.lineWidth = 5;
+    context.fillRect(10,10,50,50);
+
+    context.clearRect(30,30,20,20);
+    
+
+    // context.fillStyle = "red";
+    // context.fillRect(10,10,100,100);
+
+    //Draw line
+    // context.moveTo(0,0);
+    // context.lineTo(150,60);
+    // context.lineWidth = 10;
+    // context.strokeStyle = "red";
+    // context.lineCap = "round";
+    // context.stroke();
+
+    // //Draw circle
+    // context.beginPath();
+    // context.arc(95,50,35,0, 2* Math.PI);
+    // context.stroke();
+
+</script>   
